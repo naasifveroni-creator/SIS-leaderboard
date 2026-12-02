@@ -1,2307 +1,1432 @@
 {
-  "week": "Week of Nov 1, 2026 – Nov 30, 2026",
+  "week": "Week of Nov 30, 2026 – Dec 1, 2026",
   "teams": [
     {
-      "name": "Laaiqah Wassung",
-      "score": "96.39%",
+      "name": "Philander, Robyn (Acting TL)",
+      "score": "100.00%",
       "rank": 1
     },
     {
-      "name": "Seth Wegewarth",
-      "score": "93.48%",
+      "name": "Sbabalwe Mqina",
+      "score": "100.00%",
       "rank": 2
     },
     {
-      "name": "Kezia Davids",
-      "score": "92.16%",
+      "name": "Thaaqib Dawood",
+      "score": "100.00%",
       "rank": 3
     },
     {
-      "name": "Siyabonga Mdutyana",
-      "score": "91.25%",
+      "name": "Justin Salisbury",
+      "score": "100.00%",
       "rank": 4
     },
     {
-      "name": "Krawe, Ethel Zanele Lelethu",
-      "score": "90.71%",
+      "name": "Mollar, Roxanne (Acting TL)",
+      "score": "100.00%",
       "rank": 5
     },
     {
-      "name": "Sbabalwe Mqina",
-      "score": "90.64%",
+      "name": "Daniel Van Der Poel",
+      "score": "100.00%",
       "rank": 6
     },
     {
-      "name": "Cassidy Hindley",
-      "score": "90.32%",
+      "name": "Tina Barron",
+      "score": "100.00%",
       "rank": 7
     },
     {
-      "name": "Logan Valentine",
-      "score": "90.16%",
+      "name": "Waylon Alexander",
+      "score": "100.00%",
       "rank": 8
     },
     {
-      "name": "Justin Salisbury",
-      "score": "90.13%",
+      "name": "Luve Ntshinga",
+      "score": "100.00%",
       "rank": 9
     },
     {
-      "name": "Drew Kleynhans/Belladine George",
-      "score": "90.12%",
+      "name": "Geva, Amahle (Acting TL)",
+      "score": "100.00%",
       "rank": 10
     },
     {
-      "name": "Nomvelo Majola",
-      "score": "89.97%",
+      "name": "Nonkululeko Mohlanga (Acting TL)",
+      "score": "96.00%",
       "rank": 11
     },
     {
-      "name": "Nzimande, Thembela A (Acting TL)",
-      "score": "89.69%",
+      "name": "Siyabonga Mdutyana",
+      "score": "95.31%",
       "rank": 12
     },
     {
-      "name": "Drew Kleynhans/Belladine George",
-      "score": "89.61%",
+      "name": "Moegamat Naeem Abrahams",
+      "score": "91.67%",
       "rank": 13
     },
     {
-      "name": "Geva, Amahle (Acting TL)",
-      "score": "89.59%",
+      "name": "Botshelo Manoko",
+      "score": "90.91%",
       "rank": 14
     },
     {
-      "name": "Drew Kleynhans",
-      "score": "89.51%",
+      "name": "Terrayn Moses",
+      "score": "90.91%",
       "rank": 15
     },
     {
-      "name": "Krawe, Ethel Zanele Lelethu",
-      "score": "89.40%",
+      "name": "Seth Wegewarth",
+      "score": "90.32%",
       "rank": 16
     },
     {
-      "name": "Tina Barron",
-      "score": "89.32%",
+      "name": "Laaiqah Wassung",
+      "score": "90.00%",
       "rank": 17
     },
     {
-      "name": "Magnolia Smidt",
-      "score": "89.13%",
+      "name": "Fortune, Skyla L",
+      "score": "88.24%",
       "rank": 18
     },
     {
-      "name": "Sinovuyo Skeyi",
-      "score": "88.97%",
+      "name": "Axola Zicina",
+      "score": "87.88%",
       "rank": 19
     },
     {
-      "name": "Drew Kleynhans",
-      "score": "88.76%",
+      "name": "Carolus, Charleston T (Acting TL)",
+      "score": "87.10%",
       "rank": 20
     },
     {
-      "name": "Carolus, Charleston T (Acting TL)",
-      "score": "88.67%",
+      "name": "Nomvelo Majola",
+      "score": "84.62%",
       "rank": 21
     },
     {
-      "name": "Zintle Ngombane",
-      "score": "88.49%",
+      "name": "Drew Kleynhans",
+      "score": "84.21%",
       "rank": 22
     },
     {
-      "name": "Luve Ntshinga",
-      "score": "88.42%",
+      "name": "Logan Valentine",
+      "score": "83.33%",
       "rank": 23
     },
     {
-      "name": "Rafeeq Bosch (Acting TL)",
-      "score": "88.41%",
+      "name": "Shaquel Bux",
+      "score": "83.33%",
       "rank": 24
     },
     {
-      "name": "Philander, Robyn (Acting TL)",
-      "score": "87.99%",
+      "name": "Ryan Claasen",
+      "score": "82.93%",
       "rank": 25
     },
     {
-      "name": "Fortune, Skyla L",
-      "score": "87.88%",
+      "name": "Asiphe Koloyi",
+      "score": "81.82%",
       "rank": 26
     },
     {
-      "name": "Nonkululeko Mohlanga (Acting TL)",
-      "score": "87.83%",
+      "name": "Zintle Ngombane",
+      "score": "81.03%",
       "rank": 27
     },
     {
-      "name": "Waylon Alexander",
-      "score": "87.81%",
+      "name": "Zintle Daba",
+      "score": "79.49%",
       "rank": 28
     },
     {
-      "name": "Zintle Daba",
-      "score": "87.35%",
+      "name": "Viwe Saleni (Acting TL)",
+      "score": "77.78%",
       "rank": 29
     },
     {
-      "name": "Moegamat Naeem Abrahams",
-      "score": "87.11%",
+      "name": "Dylan Arendse",
+      "score": "75.61%",
       "rank": 30
     },
     {
-      "name": "Carolus, Charleston T (Acting TL)",
-      "score": "87.06%",
+      "name": "Siphovuyo Fanti",
+      "score": "75.00%",
       "rank": 31
     },
     {
-      "name": "Thaaqib Dawood",
-      "score": "86.65%",
+      "name": "Jo-Dien Martin",
+      "score": "72.73%",
       "rank": 32
     },
     {
-      "name": "Ryan Claasen",
-      "score": "86.62%",
+      "name": "Jesse Machelm",
+      "score": "71.43%",
       "rank": 33
     },
     {
-      "name": "Dylan Arendse",
-      "score": "86.33%",
+      "name": "Krawe, Ethel Zanele Lelethu",
+      "score": "70.43%",
       "rank": 34
     },
     {
-      "name": "Terrayn Moses",
-      "score": "85.75%",
+      "name": "Sinovuyo Skeyi",
+      "score": "69.44%",
       "rank": 35
     },
     {
-      "name": "Shaquel Bux",
-      "score": "85.71%",
+      "name": "Rafeeq Bosch (Acting TL)",
+      "score": "69.23%",
       "rank": 36
     },
     {
-      "name": "Daniel Van Der Poel",
-      "score": "84.60%",
+      "name": "Alexander, Bathielah (Acting TL)",
+      "score": "66.67%",
       "rank": 37
     },
     {
-      "name": "Vuyolwethu Qamata",
-      "score": "83.80%",
+      "name": "Nzimande, Thembela A (Acting TL)",
+      "score": "60.00%",
       "rank": 38
     },
     {
-      "name": "Siphovuyo Fanti",
-      "score": "82.78%",
+      "name": "Mogamat Muaath Saban",
+      "score": "58.33%",
       "rank": 39
     },
     {
-      "name": "Mollar, Roxanne (Acting TL)",
-      "score": "82.67%",
+      "name": "Alisa Abrahams (Acting TL OJT)",
+      "score": "50.00%",
       "rank": 40
-    },
-    {
-      "name": "Vuyolwethu Qamata",
-      "score": "82.66%",
-      "rank": 41
-    },
-    {
-      "name": "Jo-Dien Martin",
-      "score": "82.50%",
-      "rank": 42
-    },
-    {
-      "name": "Farouk Wilson",
-      "score": "81.72%",
-      "rank": 43
-    },
-    {
-      "name": "Viwe Saleni (Acting TL)",
-      "score": "78.61%",
-      "rank": 44
-    },
-    {
-      "name": "Jesse Machelm",
-      "score": "77.82%",
-      "rank": 45
-    },
-    {
-      "name": "Mogamat Muaath Saban",
-      "score": "76.15%",
-      "rank": 46
-    },
-    {
-      "name": "Sinovuyo Skeyi",
-      "score": "75.00%",
-      "rank": 47
     }
   ],
   "agents": [
     {
-      "name": "Bavu, Achume",
+      "name": "Williams, Tamia",
       "score": "100.00%",
       "rank": 1
     },
     {
-      "name": "Mohlanga, Nonkululeko",
+      "name": "Siwayiza, Ahlumile Z",
       "score": "100.00%",
       "rank": 2
     },
     {
-      "name": "Petersen, Kaylin",
+      "name": "Hendricks, Kacey S",
       "score": "100.00%",
       "rank": 3
     },
     {
-      "name": "Maquena, Alton W",
+      "name": "Butsi, Yonela",
       "score": "100.00%",
       "rank": 4
     },
     {
-      "name": "Abrahams, Zainab",
+      "name": "Davids, Kealyn",
       "score": "100.00%",
       "rank": 5
     },
     {
-      "name": "Damonse, Gretchen A",
+      "name": "ndawule, Mbaraka",
       "score": "100.00%",
       "rank": 6
     },
     {
-      "name": "Smythe, Jessica",
+      "name": "Ndlovu, Sandra",
       "score": "100.00%",
       "rank": 7
     },
     {
-      "name": "Josephus, Cayden",
+      "name": "Petersen, Tyra",
       "score": "100.00%",
       "rank": 8
     },
     {
-      "name": "Mollar, Roxanne",
+      "name": "Adams, Imtiaz",
       "score": "100.00%",
       "rank": 9
     },
     {
-      "name": "Malingo, Jodie",
+      "name": "Mnyango, Lisakhanya",
       "score": "100.00%",
       "rank": 10
     },
     {
-      "name": "Khuzwayo, Damian",
+      "name": "Bazi, Amahle",
       "score": "100.00%",
       "rank": 11
     },
     {
-      "name": "Bux, Shaquel",
+      "name": "Mntwini, Wanda",
       "score": "100.00%",
       "rank": 12
     },
     {
-      "name": "Mnqandi, Hlumelo Z",
+      "name": "Mayana, Mbase",
       "score": "100.00%",
       "rank": 13
     },
     {
-      "name": "Landsman, Andrea",
+      "name": "Roodman, Candice M",
       "score": "100.00%",
       "rank": 14
     },
     {
-      "name": "Ntamo, Thinathi",
+      "name": "Deal, Trent J",
       "score": "100.00%",
       "rank": 15
     },
     {
-      "name": "Cassiem, Fawaz",
+      "name": "Nozaza, Lukho",
       "score": "100.00%",
       "rank": 16
     },
     {
-      "name": "Saleni, Viwe",
+      "name": "Swartz, Jonathan J",
       "score": "100.00%",
       "rank": 17
     },
     {
-      "name": "Luyeye, Jade W",
+      "name": "Gcilitshana, Uzukhanye E",
       "score": "100.00%",
       "rank": 18
     },
     {
-      "name": "Meyer, Anushka",
+      "name": "Alexander, Mujahid",
       "score": "100.00%",
       "rank": 19
     },
     {
-      "name": "Fortuin, Cleo-Joshrick",
+      "name": "Adams, Amber B",
       "score": "100.00%",
       "rank": 20
     },
     {
-      "name": "Pretorius, Nikita L",
+      "name": "Mtiki, Sisipho",
       "score": "100.00%",
       "rank": 21
     },
     {
-      "name": "Van der Merwe, Kaylin",
+      "name": "Matthews, Josh A",
       "score": "100.00%",
       "rank": 22
     },
     {
-      "name": "Pearce, Nuraaz",
+      "name": "Tshapi, Naledi S",
       "score": "100.00%",
       "rank": 23
     },
     {
-      "name": "JEMIMA GANGER",
+      "name": "Jackson, Zaheer",
       "score": "100.00%",
       "rank": 24
     },
     {
-      "name": "Gugushe, Onawanda L",
+      "name": "Nxano, Okuhle H",
       "score": "100.00%",
       "rank": 25
     },
     {
-      "name": "Alexander, Bathielah",
+      "name": "Kolbee, Tamryn",
       "score": "100.00%",
       "rank": 26
     },
     {
-      "name": "Kamish, Mogamad S",
+      "name": "Hendricks, Abdul-Malik",
       "score": "100.00%",
       "rank": 27
     },
     {
-      "name": "Lewis, Lindsay Lornay",
+      "name": "Nordien, Uzair",
       "score": "100.00%",
       "rank": 28
     },
     {
-      "name": "Sofute, Ondela",
+      "name": "Hamilton, Kim P",
       "score": "100.00%",
       "rank": 29
     },
     {
-      "name": "Steyn, Zaheer",
+      "name": "Fisher, Chloe P",
       "score": "100.00%",
       "rank": 30
     },
     {
-      "name": "Nchupetsang, Atlarelang",
+      "name": "Swartz, Mujahid",
       "score": "100.00%",
       "rank": 31
     },
     {
-      "name": "Fatyi, Zikhona",
+      "name": "Hair, Moegamat R",
       "score": "100.00%",
       "rank": 32
     },
     {
-      "name": "Mdedetyana, Sihle",
+      "name": "Kruger, Melissa",
       "score": "100.00%",
       "rank": 33
     },
     {
-      "name": "Gouvias, Kiara",
+      "name": "Willemse, Zatelyn",
       "score": "100.00%",
       "rank": 34
     },
     {
-      "name": "Samuels, Dylan",
+      "name": "Jama, Siphokazi",
       "score": "100.00%",
       "rank": 35
     },
     {
-      "name": "Abrahams, Mogamat Sohail",
+      "name": "Baatjies, Robyn- Lee",
       "score": "100.00%",
       "rank": 36
     },
     {
-      "name": "West, Megan",
+      "name": "Petersen, Sameer",
       "score": "100.00%",
       "rank": 37
     },
     {
-      "name": "Matthews, Josh A",
+      "name": "Sauls, Nevaeh K",
       "score": "100.00%",
       "rank": 38
     },
     {
-      "name": "Leeman, Israfil",
+      "name": "Arendse, Mikael S",
       "score": "100.00%",
       "rank": 39
     },
     {
-      "name": "Jones, Hannah-Lee",
+      "name": "Notenga, Avethandwa",
       "score": "100.00%",
       "rank": 40
     },
     {
-      "name": "Masamba, Nowa",
+      "name": "Thebe, Lethabo F",
       "score": "100.00%",
       "rank": 41
     },
     {
-      "name": "Johnson, Mohammad A",
+      "name": "Mentor, Micah",
       "score": "100.00%",
       "rank": 42
     },
     {
-      "name": "Morrison, Edric C",
+      "name": "Leonard, Khaleeqa",
       "score": "100.00%",
       "rank": 43
     },
     {
-      "name": "SOMILA NDOBOZA",
+      "name": "Sibidla, Hlomela Nomawonga",
       "score": "100.00%",
       "rank": 44
     },
     {
-      "name": "Nonyukela, Zukhanye",
+      "name": "Fillies, Divan X",
       "score": "100.00%",
       "rank": 45
     },
     {
-      "name": "Carstens, Rosco",
+      "name": "Lotz, Cassidy",
       "score": "100.00%",
       "rank": 46
     },
     {
-      "name": "NADIA RILEY",
+      "name": "Onyeme, Ebube",
       "score": "100.00%",
       "rank": 47
     },
     {
-      "name": "Makhawula, Sinoxolo",
+      "name": "Fatyi, Zikhona",
       "score": "100.00%",
       "rank": 48
     },
     {
-      "name": "Silwana, Uyathandwa",
+      "name": "Nkadimeng, Kgokong",
       "score": "100.00%",
       "rank": 49
     },
     {
-      "name": "Abrahams, Abdul",
+      "name": "Mesias, Kiarah M",
       "score": "100.00%",
       "rank": 50
     },
     {
-      "name": "Joyi, Aluta",
+      "name": "Sedicello, Denise",
       "score": "100.00%",
       "rank": 51
     },
     {
-      "name": "Toring, Chad S",
+      "name": "Rylands, Zaahirah",
       "score": "100.00%",
       "rank": 52
     },
     {
-      "name": "Tshazibane, Chuma",
+      "name": "Spolander, Logan P",
       "score": "100.00%",
       "rank": 53
     },
     {
-      "name": "Mashabane, Sphiwe",
+      "name": "Van Der Colff, Britney",
       "score": "100.00%",
       "rank": 54
     },
     {
-      "name": "Davids, Amiena",
+      "name": "De Wee, Denisha",
       "score": "100.00%",
       "rank": 55
     },
     {
-      "name": "Mntwini, Wanda",
+      "name": "Botha, Cody",
       "score": "100.00%",
       "rank": 56
     },
     {
-      "name": "PRECIOUS RANGATA",
+      "name": "Kerr, Cullan",
       "score": "100.00%",
       "rank": 57
     },
     {
-      "name": "Ntsoara, Tshidi",
+      "name": "Petersen, Micheala L",
       "score": "100.00%",
       "rank": 58
     },
     {
-      "name": "Dick, Warrick",
+      "name": "Blayi, Boniswa",
       "score": "100.00%",
       "rank": 59
     },
     {
-      "name": "Pyl, Brooklynn",
+      "name": "Hudsonberg, Keysha H",
       "score": "100.00%",
       "rank": 60
     },
     {
-      "name": "Thomas, Wesley",
+      "name": "Leibrandt, Adam G",
       "score": "100.00%",
       "rank": 61
     },
     {
-      "name": "Petersen, Jordan Lee",
+      "name": "Bivuvu, Joshua M",
       "score": "100.00%",
       "rank": 62
     },
     {
-      "name": "Majodina, Zoleka",
+      "name": "Mkabayi, Qhawekazi",
       "score": "100.00%",
       "rank": 63
     },
     {
-      "name": "Lang, Emile",
+      "name": "Thebus, Nawhaal",
       "score": "100.00%",
       "rank": 64
     },
     {
-      "name": "Williams, Denica",
+      "name": "Bonyongo, Lorna",
       "score": "100.00%",
       "rank": 65
     },
     {
-      "name": "Samauel, Zaiyaan",
+      "name": "Luke, Entle Lisa",
       "score": "100.00%",
       "rank": 66
     },
     {
-      "name": "Fillies, Divan X",
+      "name": "Van Wyk, Fiona",
       "score": "100.00%",
       "rank": 67
     },
     {
-      "name": "Christian, Thomas",
+      "name": "Bunu, Sandiswa",
       "score": "100.00%",
       "rank": 68
     },
     {
-      "name": "Van Der Berg, Rian",
+      "name": "Williams, Zenobia",
       "score": "100.00%",
       "rank": 69
     },
     {
-      "name": "Arendse, Dylan C",
+      "name": "MIHLALI DINGAAN",
       "score": "100.00%",
       "rank": 70
     },
     {
-      "name": "JAMES KOCK",
+      "name": "Alexander, Masoed R",
       "score": "100.00%",
       "rank": 71
     },
     {
-      "name": "Daniels, Amirah",
+      "name": "Keet, Shameega",
       "score": "100.00%",
       "rank": 72
     },
     {
-      "name": "Maqula, Yonela",
+      "name": "Khuzwayo, Damian",
       "score": "100.00%",
       "rank": 73
     },
     {
-      "name": "Pieters, Zeta",
+      "name": "ANAM MABINDISA",
       "score": "100.00%",
       "rank": 74
     },
     {
-      "name": "Rossier, Uzair",
+      "name": "ABDURAGMAAN BENJAMIN",
       "score": "100.00%",
       "rank": 75
     },
     {
-      "name": "Mamputa, Bakithi",
+      "name": "Mvula, Samkelisiwe",
       "score": "100.00%",
       "rank": 76
     },
     {
-      "name": "Lewis, Tegan",
+      "name": "Van Wyk, Naeema",
       "score": "100.00%",
       "rank": 77
     },
     {
-      "name": "Kokelea, Nembalemba",
+      "name": "Goodman, Arthur",
       "score": "100.00%",
       "rank": 78
     },
     {
-      "name": "LUTHO XOKIYANA",
+      "name": "KIERAAN RYKLIEF",
       "score": "100.00%",
       "rank": 79
     },
     {
-      "name": "Skolpat, Tandile A",
+      "name": "Baba, Alisha S",
       "score": "100.00%",
       "rank": 80
     },
     {
-      "name": "Weber, Caleb",
+      "name": "Manyisane, Zozibini",
       "score": "100.00%",
       "rank": 81
     },
     {
-      "name": "Swartz, Jonathan J",
+      "name": "Okeke, Odinaka C",
       "score": "100.00%",
       "rank": 82
     },
     {
-      "name": "Bani, Siyavuya",
+      "name": "Bailey, Zita C",
       "score": "100.00%",
       "rank": 83
     },
     {
-      "name": "Jacobs, Zoe",
+      "name": "Eksteen, Kristen M",
       "score": "100.00%",
       "rank": 84
     },
     {
-      "name": "CHRISTINE LEE ALLEN",
+      "name": "Vergotine, Reagan J",
       "score": "100.00%",
       "rank": 85
     },
     {
-      "name": "SIVE MRIBA",
+      "name": "Ngcengane, Mivuyo",
       "score": "100.00%",
       "rank": 86
     },
     {
-      "name": "SIYASAMKELA NONGENA",
+      "name": "Mgolozeli, Kamvalethu",
       "score": "100.00%",
       "rank": 87
     },
     {
-      "name": "Spogter, Faith F",
+      "name": "Makatangana, Kamvelihle",
       "score": "100.00%",
       "rank": 88
     },
     {
-      "name": "Booley, Taahir",
+      "name": "Lenders, Ethan",
       "score": "100.00%",
       "rank": 89
     },
     {
-      "name": "MIHLALI DINGAAN",
+      "name": "Heuvel, Cassidy L",
       "score": "100.00%",
       "rank": 90
     },
     {
-      "name": "KAILIN VICTORIA LEE RILEY",
+      "name": "Gordi, Bladen",
       "score": "100.00%",
       "rank": 91
     },
     {
-      "name": "BHONGOLETHU MFENYANA",
+      "name": "Sasman, Caden S",
       "score": "100.00%",
       "rank": 92
     },
     {
-      "name": "LOYISO PITOLO",
+      "name": "Thomas, Riyaas",
       "score": "100.00%",
       "rank": 93
     },
     {
-      "name": "LIAM CUPIDO",
+      "name": "Yaso, Esihle",
       "score": "100.00%",
       "rank": 94
     },
     {
-      "name": "ANSHLEY EUROPA",
+      "name": "Siyo, Nathi",
       "score": "100.00%",
       "rank": 95
     },
     {
-      "name": "BITHIAH PIET",
+      "name": "Boqwana, Zusiphe",
       "score": "100.00%",
       "rank": 96
     },
     {
-      "name": "Tshalane, Asanda",
+      "name": "KIARA GLADDEN",
       "score": "100.00%",
       "rank": 97
     },
     {
-      "name": "CHLOE MABOLE",
+      "name": "Prins, Andrew M",
       "score": "100.00%",
       "rank": 98
     },
     {
-      "name": "JONAS NGOMANE",
+      "name": "Lang, Emile",
       "score": "100.00%",
       "rank": 99
     },
     {
-      "name": "BOKANG NTSHALLA",
+      "name": "Africa, Jordan D",
       "score": "100.00%",
       "rank": 100
     },
     {
-      "name": "CHARLENE OKOH",
+      "name": "Adriaanse, Moegamat Yaseen",
       "score": "100.00%",
       "rank": 101
     },
     {
-      "name": "THALITHA TIYA",
+      "name": "Ntshinka, Linathi A",
       "score": "100.00%",
       "rank": 102
     },
     {
-      "name": "NATASHA NAIDOO",
+      "name": "MARLYN CUPIDO",
       "score": "100.00%",
       "rank": 103
     },
     {
-      "name": "PEARL PALISA NHLUMAYO",
+      "name": "Gonda, Tamrynn",
       "score": "100.00%",
       "rank": 104
     },
     {
-      "name": "Zicina, Axola",
+      "name": "ZIZIPHO MFAZWE",
       "score": "100.00%",
       "rank": 105
     },
     {
-      "name": "Visagie, Diego",
+      "name": "Nyongwana, Lilitha",
       "score": "100.00%",
       "rank": 106
     },
     {
-      "name": "SISANDA DLULANE",
+      "name": "Lang, Carl T",
       "score": "100.00%",
       "rank": 107
     },
     {
-      "name": "Sasa, Lathitha",
+      "name": "Adonis, Cohen",
       "score": "100.00%",
       "rank": 108
     },
     {
-      "name": "NIKITA GOLIATH",
+      "name": "Mitchell, Conley C",
       "score": "100.00%",
       "rank": 109
     },
     {
-      "name": "Adams, Nathan C",
-      "score": "98.90%",
+      "name": "Madikane, Zinathi",
+      "score": "100.00%",
       "rank": 110
     },
     {
-      "name": "Mahlasela, Sinokuhle",
-      "score": "98.46%",
+      "name": "Carelse, Cheslyn K",
+      "score": "100.00%",
       "rank": 111
     },
     {
-      "name": "Wyngardt, Casey",
-      "score": "98.39%",
+      "name": "Boks, Byron",
+      "score": "100.00%",
       "rank": 112
     },
     {
-      "name": "Swartz, Mujahid",
-      "score": "98.21%",
+      "name": "SIPHOKAZI NDZITSHE",
+      "score": "100.00%",
       "rank": 113
     },
     {
-      "name": "Van Rooyen, Elizabeth",
-      "score": "98.11%",
+      "name": "MICKYLE VAN REENEN",
+      "score": "100.00%",
       "rank": 114
     },
     {
-      "name": "Hamilton, Kim P",
-      "score": "98.00%",
+      "name": "JANE VAN WYK",
+      "score": "100.00%",
       "rank": 115
     },
     {
-      "name": "Goliath, Natania",
-      "score": "97.83%",
+      "name": "Stoffels, Junaid",
+      "score": "100.00%",
       "rank": 116
     },
     {
-      "name": "Schroeder, Nazneen",
-      "score": "97.78%",
+      "name": "Jamsana, Nonikwa",
+      "score": "100.00%",
       "rank": 117
     },
     {
-      "name": "Noqekwa, Kanyisa M",
-      "score": "97.74%",
+      "name": "AYDEN SWARTBOOI",
+      "score": "100.00%",
       "rank": 118
     },
     {
-      "name": "Whiting, Jayden",
-      "score": "97.73%",
+      "name": "Petersen, Carlinne C",
+      "score": "100.00%",
       "rank": 119
     },
     {
-      "name": "Leibrandt, Adam G",
-      "score": "97.67%",
+      "name": "Kessie, Caysey R",
+      "score": "100.00%",
       "rank": 120
     },
     {
-      "name": "Eksteen, Zena C",
-      "score": "97.44%",
+      "name": "Bula, Liyabona",
+      "score": "100.00%",
       "rank": 121
     },
     {
-      "name": "Estment, Declan",
-      "score": "97.37%",
+      "name": "Qureshi, Abohurera",
+      "score": "100.00%",
       "rank": 122
     },
     {
-      "name": "Abrahams, Moegammad Basheer",
-      "score": "97.22%",
+      "name": "LILITHA MHATU",
+      "score": "100.00%",
       "rank": 123
     },
     {
-      "name": "Johnson, Mogamat Fawaaz",
-      "score": "97.14%",
+      "name": "Weber, Caleb",
+      "score": "100.00%",
       "rank": 124
     },
     {
-      "name": "Tokwe, Sinabo",
-      "score": "97.12%",
+      "name": "Buekes, Casiddy",
+      "score": "100.00%",
       "rank": 125
     },
     {
-      "name": "Butsi, Yonela",
-      "score": "97.10%",
+      "name": "Siwayiza, Likhona",
+      "score": "100.00%",
       "rank": 126
     },
     {
-      "name": "Rhode, Tamryn M",
-      "score": "97.06%",
+      "name": "Jacobs, Mickyle D",
+      "score": "100.00%",
       "rank": 127
     },
     {
-      "name": "Van Heerden, Chante",
-      "score": "97.06%",
+      "name": "De Vree, Stephanie",
+      "score": "100.00%",
       "rank": 128
     },
     {
-      "name": "Solomon, Lindokuhle",
-      "score": "97.03%",
+      "name": "Nondumo, Viwe",
+      "score": "100.00%",
       "rank": 129
     },
     {
-      "name": "Herman, Toshca T",
-      "score": "96.97%",
+      "name": "Lufele, Aluta",
+      "score": "100.00%",
       "rank": 130
     },
     {
-      "name": "Curnow, Jade",
-      "score": "96.92%",
+      "name": "KEOMA DOMINGOS",
+      "score": "100.00%",
       "rank": 131
     },
     {
-      "name": "Levendal, Tashreeq",
-      "score": "96.67%",
+      "name": "Snyers, Charmick G",
+      "score": "100.00%",
       "rank": 132
     },
     {
-      "name": "Arendse, Mikael S",
-      "score": "96.62%",
+      "name": "Mangcayi, Mzwandile J",
+      "score": "100.00%",
       "rank": 133
     },
     {
-      "name": "Smidt, Germaine",
-      "score": "96.61%",
+      "name": "Soetsane, Amohelang",
+      "score": "100.00%",
       "rank": 134
     },
     {
-      "name": "Matseke, Oarabile S",
-      "score": "96.43%",
+      "name": "SIVE MRIBA",
+      "score": "100.00%",
       "rank": 135
     },
     {
-      "name": "Ngamlana, Liso",
-      "score": "96.37%",
+      "name": "Sheldon, Nathan L",
+      "score": "100.00%",
       "rank": 136
     },
     {
-      "name": "Hudsonberg, Keysha H",
-      "score": "96.36%",
+      "name": "Soganga, Anele",
+      "score": "100.00%",
       "rank": 137
     },
     {
-      "name": "Edwards, Ismail",
-      "score": "96.32%",
+      "name": "KASHIEFA MADATT",
+      "score": "100.00%",
       "rank": 138
     },
     {
-      "name": "Mgwanqa, Mihle",
-      "score": "96.30%",
+      "name": "Njamela, Sandisiwe",
+      "score": "100.00%",
       "rank": 139
     },
     {
-      "name": "Wynand, Kyle",
-      "score": "96.30%",
+      "name": "Prinsloo, Leche L",
+      "score": "100.00%",
       "rank": 140
     },
     {
-      "name": "Mitchell, Chelsea",
-      "score": "96.30%",
+      "name": "KIARA LIEDEMAN",
+      "score": "100.00%",
       "rank": 141
     },
     {
-      "name": "Ngubomb, Hlomla",
-      "score": "96.19%",
+      "name": "Fiellies, Tamia",
+      "score": "100.00%",
       "rank": 142
     },
     {
-      "name": "Petersen, Zaheer",
-      "score": "96.08%",
+      "name": "AAKIFAH VICTOR",
+      "score": "100.00%",
       "rank": 143
     },
     {
-      "name": "Sauls, Nevaeh K",
-      "score": "96.00%",
+      "name": "Noqekwa, Kanyisa M",
+      "score": "100.00%",
       "rank": 144
     },
     {
-      "name": "Munnik, Lazhay",
-      "score": "96.00%",
+      "name": "Cornelius, Zahra",
+      "score": "100.00%",
       "rank": 145
     },
     {
-      "name": "Benjamin, Tashrique",
-      "score": "95.83%",
+      "name": "ALEX LINDT",
+      "score": "100.00%",
       "rank": 146
     },
     {
-      "name": "Petersen, Carlinne C",
-      "score": "95.77%",
+      "name": "Mavuso, Ntokazi",
+      "score": "100.00%",
       "rank": 147
     },
     {
-      "name": "Geswindt, Shavone E",
-      "score": "95.74%",
+      "name": "Mayekiso, Lisakhanya",
+      "score": "100.00%",
       "rank": 148
     },
     {
-      "name": "Layman, Mogamat W",
-      "score": "95.71%",
+      "name": "Hajwanie, Mikaeel",
+      "score": "100.00%",
       "rank": 149
     },
     {
-      "name": "Thebe, Lethabo F",
-      "score": "95.70%",
+      "name": "Petersen, Zainab",
+      "score": "100.00%",
       "rank": 150
     },
     {
-      "name": "Abrahams, Salman",
-      "score": "95.65%",
+      "name": "BHONGOLETHU MFENYANA",
+      "score": "100.00%",
       "rank": 151
     },
     {
-      "name": "Abrahams, Tamson L",
-      "score": "95.56%",
+      "name": "Mentyisi, Wongalethu",
+      "score": "100.00%",
       "rank": 152
     },
     {
-      "name": "Roelofse, Lyle",
-      "score": "95.56%",
+      "name": "Ndabakayise, Lisakhanya",
+      "score": "100.00%",
       "rank": 153
     },
     {
-      "name": "Soetsane, Amohelang",
-      "score": "95.56%",
+      "name": "Titus, Mogammad Ayoob",
+      "score": "100.00%",
       "rank": 154
     },
     {
-      "name": "Soganga, Anele",
-      "score": "95.56%",
+      "name": "Bizimana, Melisa",
+      "score": "100.00%",
       "rank": 155
     },
     {
-      "name": "Ngcungama, Mlondolozi A",
-      "score": "95.51%",
+      "name": "Bailey, Kheyonte",
+      "score": "100.00%",
       "rank": 156
     },
     {
-      "name": "Jacobs, Siraaj",
-      "score": "95.48%",
+      "name": "Adams, Keshia",
+      "score": "100.00%",
       "rank": 157
     },
     {
-      "name": "Carelse, Cheslyn K",
-      "score": "95.35%",
+      "name": "Matutu, Sisipho",
+      "score": "100.00%",
       "rank": 158
     },
     {
-      "name": "Johaar, Mogammat Nasrud-Deen",
-      "score": "95.24%",
+      "name": "Kostile, Yamnkela E",
+      "score": "100.00%",
       "rank": 159
     },
     {
-      "name": "Forbes, Zahrah",
-      "score": "95.00%",
+      "name": "Coulsen, Lyle",
+      "score": "100.00%",
       "rank": 160
     },
     {
-      "name": "Hair, Moegamat R",
-      "score": "95.00%",
+      "name": "Suleiman, Riyaanah",
+      "score": "100.00%",
       "rank": 161
     },
     {
-      "name": "Filander, Jason",
-      "score": "94.96%",
+      "name": "Fisher, Robin-Leigh T",
+      "score": "100.00%",
       "rank": 162
     },
     {
-      "name": "Van Niekerk, Keano",
-      "score": "94.94%",
+      "name": "Amroodt, Zolah J",
+      "score": "100.00%",
       "rank": 163
     },
     {
-      "name": "De Wet, Cameron",
-      "score": "94.87%",
+      "name": "KEIFER BOOYSEN",
+      "score": "100.00%",
       "rank": 164
     },
     {
-      "name": "Siwayiza, Likhona",
-      "score": "94.87%",
+      "name": "Mohamed, Muneebah",
+      "score": "100.00%",
       "rank": 165
     },
     {
-      "name": "Bruiners, Joshua",
-      "score": "94.87%",
+      "name": "Komani, Siyamthanda",
+      "score": "100.00%",
       "rank": 166
     },
     {
-      "name": "Morris, Shameerah",
-      "score": "94.83%",
+      "name": "Ndibongo, Olwam",
+      "score": "100.00%",
       "rank": 167
     },
     {
-      "name": "Abrahams, Jamie-Lee",
-      "score": "94.74%",
+      "name": "Karriem, Jawaad",
+      "score": "100.00%",
       "rank": 168
     },
     {
-      "name": "Williams, Casey",
-      "score": "94.67%",
+      "name": "Reid, Cassidy",
+      "score": "100.00%",
       "rank": 169
     },
     {
-      "name": "Dreyer, Travis J",
-      "score": "94.59%",
+      "name": "Hendricks, Tasriq",
+      "score": "100.00%",
       "rank": 170
     },
     {
-      "name": "Christians, Moegamat Nur",
-      "score": "94.59%",
+      "name": "Meyer, Alex L",
+      "score": "100.00%",
       "rank": 171
     },
     {
-      "name": "Forbes, Kian",
-      "score": "94.59%",
+      "name": "THEODRA PLAATJIES",
+      "score": "100.00%",
       "rank": 172
     },
     {
-      "name": "Davids, Kealyn",
-      "score": "94.53%",
+      "name": "Abrahams, Na'eela",
+      "score": "100.00%",
       "rank": 173
     },
     {
-      "name": "Saliegh, Dean",
-      "score": "94.51%",
+      "name": "Layman, Mogamat W",
+      "score": "100.00%",
       "rank": 174
     },
     {
-      "name": "Karriem, Jawaad",
-      "score": "94.51%",
+      "name": "LAEEQA BOONZAAIER",
+      "score": "100.00%",
       "rank": 175
     },
     {
-      "name": "Ludolph, Connor D",
-      "score": "94.44%",
+      "name": "Klink, Melnesha E",
+      "score": "100.00%",
       "rank": 176
     },
     {
-      "name": "George, Mikyle",
-      "score": "94.44%",
+      "name": "ZAAKIR KHAN",
+      "score": "100.00%",
       "rank": 177
     },
     {
-      "name": "Van Rensburg, Ashwen J",
-      "score": "94.38%",
+      "name": "CHLOE MABOLE",
+      "score": "100.00%",
       "rank": 178
     },
     {
-      "name": "Cameron, Chantel",
-      "score": "94.34%",
+      "name": "Van Heerden, Chante",
+      "score": "100.00%",
       "rank": 179
     },
     {
-      "name": "Ndibongo, Olwam",
-      "score": "94.32%",
+      "name": "Ntsoara, Tshidi",
+      "score": "100.00%",
       "rank": 180
     },
     {
-      "name": "Geldenhugs, Nabilah",
-      "score": "94.29%",
+      "name": "Building, Uminathi",
+      "score": "100.00%",
       "rank": 181
     },
     {
-      "name": "Marks, Nathaniel P",
-      "score": "94.29%",
+      "name": "Ndabeni, Amahle",
+      "score": "100.00%",
       "rank": 182
     },
     {
-      "name": "Amroodt, Zolah J",
-      "score": "94.29%",
+      "name": "Vosloo, Lindsay B",
+      "score": "100.00%",
       "rank": 183
     },
     {
-      "name": "Brown, Ozlin",
-      "score": "94.29%",
+      "name": "Bothman, Raquel",
+      "score": "100.00%",
       "rank": 184
     },
     {
-      "name": "Africa, Bowdeane",
-      "score": "94.29%",
+      "name": "MILANI TETANI",
+      "score": "100.00%",
       "rank": 185
     },
     {
-      "name": "Eksteen, Kristen M",
-      "score": "94.20%",
+      "name": "Kabila Wa Kabila, Believe",
+      "score": "100.00%",
       "rank": 186
     },
     {
-      "name": "Vokozela, Alunge",
-      "score": "94.12%",
+      "name": "Pudumo, Nako A",
+      "score": "100.00%",
       "rank": 187
     },
     {
-      "name": "Groenewald, Nicholas D",
-      "score": "94.12%",
+      "name": "Ryklief, Mish-Al",
+      "score": "100.00%",
       "rank": 188
     },
     {
-      "name": "Lenders, Ethan",
-      "score": "94.12%",
+      "name": "Mthimkulu, Nokulinda Q",
+      "score": "100.00%",
       "rank": 189
     },
     {
-      "name": "Gonda, Tamrynn",
-      "score": "94.12%",
+      "name": "Forbes, Kian",
+      "score": "100.00%",
       "rank": 190
     },
     {
-      "name": "TANIA TSHEMESE",
-      "score": "94.12%",
+      "name": "Cishe, Likhona",
+      "score": "100.00%",
       "rank": 191
     },
     {
-      "name": "Majavie, Ethan",
-      "score": "94.12%",
+      "name": "Meyer, Ethan",
+      "score": "100.00%",
       "rank": 192
     },
     {
-      "name": "Tetani, Yolani",
-      "score": "94.00%",
+      "name": "Nombewu, Bukho",
+      "score": "100.00%",
       "rank": 193
     },
     {
-      "name": "ABDURAGMAAN BENJAMIN",
-      "score": "93.94%",
+      "name": "Pollard, Christopher",
+      "score": "100.00%",
       "rank": 194
     },
     {
-      "name": "Steenberg, Nicole",
-      "score": "93.94%",
+      "name": "De Wet, Cameron",
+      "score": "100.00%",
       "rank": 195
     },
     {
-      "name": "Jardine, Nadia",
-      "score": "93.94%",
+      "name": "RAZAAN ADAMS",
+      "score": "100.00%",
       "rank": 196
     },
     {
-      "name": "Pollard, Christopher",
-      "score": "93.94%",
+      "name": "Mashiteng, Mmadibotse",
+      "score": "100.00%",
       "rank": 197
     },
     {
-      "name": "Nongxa, Siyasanga",
-      "score": "93.88%",
+      "name": "Brown, Nizaria N",
+      "score": "100.00%",
       "rank": 198
     },
     {
-      "name": "Hlalentla, Mvano",
-      "score": "93.75%",
+      "name": "Bruiners, Joshua",
+      "score": "100.00%",
       "rank": 199
     },
     {
-      "name": "Nondumo, Viwe",
-      "score": "93.75%",
+      "name": "Kalam, Moegamat",
+      "score": "100.00%",
       "rank": 200
     },
     {
-      "name": "Petersen, Zainab",
-      "score": "93.75%",
+      "name": "Johnson, Mogamat Fawaaz",
+      "score": "100.00%",
       "rank": 201
     },
     {
-      "name": "Manyisane, Zozibini",
-      "score": "93.75%",
+      "name": "Weinand, Jasmine M",
+      "score": "100.00%",
       "rank": 202
     },
     {
-      "name": "ERIN-LEE GEDULD",
-      "score": "93.75%",
+      "name": "NTOMBIZINATATHU MBATANI",
+      "score": "100.00%",
       "rank": 203
     },
     {
-      "name": "Naki, Liwalapakade",
-      "score": "93.75%",
+      "name": "LUTHO XOKIYANA",
+      "score": "100.00%",
       "rank": 204
     },
     {
-      "name": "Luke, Lilo L",
-      "score": "93.65%",
+      "name": "Davids, Mishka",
+      "score": "100.00%",
       "rank": 205
     },
     {
-      "name": "Bivuvu, Joshua M",
-      "score": "93.62%",
+      "name": "Whiting, Jayden",
+      "score": "100.00%",
       "rank": 206
     },
     {
-      "name": "ZAAHRA ORRIE",
-      "score": "93.62%",
+      "name": "Morris, Bronwyn",
+      "score": "100.00%",
       "rank": 207
     },
     {
-      "name": "Mitchell, Cleo",
-      "score": "93.59%",
+      "name": "Lakay, Qudusiyya",
+      "score": "100.00%",
       "rank": 208
     },
     {
-      "name": "firfirey, Insaaf",
-      "score": "93.55%",
+      "name": "Isaacs, Ashwanita",
+      "score": "100.00%",
       "rank": 209
     },
     {
-      "name": "Biyase, Regina Z",
-      "score": "93.55%",
+      "name": "Morilly, Mikaeel",
+      "score": "100.00%",
       "rank": 210
     },
     {
-      "name": "Nomdoe, Melachi A",
-      "score": "93.55%",
+      "name": "Petersen, Zaheer",
+      "score": "100.00%",
       "rank": 211
     },
     {
-      "name": "Madikane, Zinathi",
-      "score": "93.53%",
+      "name": "Benjamin, Joan",
+      "score": "100.00%",
       "rank": 212
     },
     {
-      "name": "Mzomba, Mihlali",
-      "score": "93.48%",
+      "name": "Levendal, Tashreeq",
+      "score": "100.00%",
       "rank": 213
     },
     {
-      "name": "Fongoqa, Kgomotso",
-      "score": "93.46%",
+      "name": "Muller, Inga",
+      "score": "100.00%",
       "rank": 214
     },
     {
-      "name": "Bailey, Zita C",
-      "score": "93.44%",
+      "name": "NICHOLINE THANDISWA QATANA",
+      "score": "100.00%",
       "rank": 215
     },
     {
-      "name": "Morris, Bronwyn",
-      "score": "93.44%",
+      "name": "Tokwe, Sinabo",
+      "score": "100.00%",
       "rank": 216
     },
     {
-      "name": "Building, Uminathi",
-      "score": "93.41%",
+      "name": "Davids, Amiena",
+      "score": "100.00%",
       "rank": 217
     },
     {
       "name": "Tyhali, Andele",
-      "score": "93.33%",
+      "score": "100.00%",
       "rank": 218
     },
     {
-      "name": "Smith, Jacqueline",
-      "score": "93.33%",
+      "name": "Williams, Laeeqa",
+      "score": "100.00%",
       "rank": 219
     },
     {
-      "name": "Benjamin, Joan",
-      "score": "93.33%",
+      "name": "Nchunu, Thato",
+      "score": "100.00%",
       "rank": 220
     },
     {
-      "name": "Bothman, Raquel",
-      "score": "93.14%",
+      "name": "Mccullam, Jordan I",
+      "score": "100.00%",
       "rank": 221
     },
     {
-      "name": "Nayimuli, Sandra S",
-      "score": "93.10%",
+      "name": "NONTANDO MAPHUMULO",
+      "score": "100.00%",
       "rank": 222
     },
     {
-      "name": "Naidoo, Keshni",
-      "score": "93.10%",
+      "name": "Matseke, Oarabile S",
+      "score": "100.00%",
       "rank": 223
     },
     {
-      "name": "Thomas, Riyaas",
-      "score": "93.10%",
+      "name": "Pakati, Likho",
+      "score": "100.00%",
       "rank": 224
     },
     {
-      "name": "Mthimkulu, Nokulinda Q",
-      "score": "93.10%",
+      "name": "Gwele, Sispho",
+      "score": "100.00%",
       "rank": 225
     },
     {
-      "name": "Fisher, Carly",
-      "score": "93.04%",
+      "name": "Gavu, Luhle",
+      "score": "100.00%",
       "rank": 226
     },
     {
-      "name": "JANE VAN WYK",
-      "score": "92.98%",
+      "name": "CHARLENE OKOH",
+      "score": "100.00%",
       "rank": 227
     },
     {
-      "name": "Petersen, Bilqees",
-      "score": "92.86%",
+      "name": "Peter, Athandwe",
+      "score": "100.00%",
       "rank": 228
     },
     {
-      "name": "Soudien, Shaye",
-      "score": "92.68%",
+      "name": "Nongxa, Siyasanga",
+      "score": "100.00%",
       "rank": 229
     },
     {
-      "name": "Brown, Nizaria N",
-      "score": "92.68%",
+      "name": "Munnik, Lazhay",
+      "score": "100.00%",
       "rank": 230
     },
     {
-      "name": "Patel, Casey",
-      "score": "92.68%",
+      "name": "RAVEN KOETENBERG",
+      "score": "100.00%",
       "rank": 231
     },
     {
-      "name": "Kock, Hanton H",
-      "score": "92.65%",
+      "name": "Davids, Mujaahid",
+      "score": "100.00%",
       "rank": 232
     },
     {
-      "name": "Kalam, Moegamat",
-      "score": "92.50%",
+      "name": "Ngubomb, Hlomla",
+      "score": "100.00%",
       "rank": 233
     },
     {
-      "name": "Sneli, Litha",
-      "score": "92.45%",
+      "name": "Brinkhuis, Jamie-Lee",
+      "score": "100.00%",
       "rank": 234
     },
     {
-      "name": "Nozaza, Lukho",
-      "score": "92.45%",
+      "name": "Brown, Ozlin",
+      "score": "100.00%",
       "rank": 235
     },
     {
-      "name": "Makalima, Luyanda",
-      "score": "92.31%",
+      "name": "Elliot, Abdul K",
+      "score": "100.00%",
       "rank": 236
     },
     {
-      "name": "Craig, Daniel",
-      "score": "92.31%",
+      "name": "ZIKHONA LINDINI",
+      "score": "100.00%",
       "rank": 237
     },
     {
-      "name": "Gude, Busisiwa T",
-      "score": "92.19%",
+      "name": "LOYISO PITOLO",
+      "score": "100.00%",
       "rank": 238
     },
     {
-      "name": "ASHLEIGH AUSTIN",
-      "score": "92.16%",
+      "name": "Brikkels, Vinchesco L",
+      "score": "100.00%",
       "rank": 239
     },
     {
-      "name": "Elliot, Abdul K",
-      "score": "92.11%",
+      "name": "Appolis, Caleb",
+      "score": "100.00%",
       "rank": 240
     },
     {
-      "name": "Gordi, Bladen",
-      "score": "92.06%",
+      "name": "Africa, Bowdeane",
+      "score": "100.00%",
       "rank": 241
     },
     {
-      "name": "September, Ronaldo F",
-      "score": "92.04%",
+      "name": "CAITLYN GOSLETT",
+      "score": "100.00%",
       "rank": 242
     },
     {
-      "name": "Mkabayi, Qhawekazi",
-      "score": "92.00%",
+      "name": "BUHLE MBUTUMA",
+      "score": "100.00%",
       "rank": 243
     },
     {
-      "name": "Jamsana, Nonikwa",
-      "score": "92.00%",
+      "name": "Mehlo, Simamnkele",
+      "score": "100.00%",
       "rank": 244
     },
     {
-      "name": "Van Wyk, Reese",
-      "score": "92.00%",
-      "rank": 245
-    },
-    {
-      "name": "Alexander, Masoed R",
-      "score": "91.98%",
-      "rank": 246
-    },
-    {
-      "name": "Eksteen, Gaynor L",
-      "score": "91.89%",
-      "rank": 247
-    },
-    {
-      "name": "Mange, Asange",
-      "score": "91.89%",
-      "rank": 248
-    },
-    {
-      "name": "Matutu, Sisipho",
-      "score": "91.89%",
-      "rank": 249
-    },
-    {
-      "name": "Jacobs, Mickyle D",
-      "score": "91.84%",
-      "rank": 250
-    },
-    {
-      "name": "Nelson, Michell J",
-      "score": "91.80%",
-      "rank": 251
-    },
-    {
-      "name": "Nelson, Zoe T",
-      "score": "91.78%",
-      "rank": 252
-    },
-    {
-      "name": "Abrahams, Machandro",
-      "score": "91.76%",
-      "rank": 253
-    },
-    {
-      "name": "Daniels, Xiomara L",
-      "score": "91.76%",
-      "rank": 254
-    },
-    {
-      "name": "Kabila Wa Kabila, Believe",
-      "score": "91.76%",
-      "rank": 255
-    },
-    {
-      "name": "Adams, Keshia",
-      "score": "91.76%",
-      "rank": 256
-    },
-    {
-      "name": "Deal, Trent J",
-      "score": "91.67%",
-      "rank": 257
-    },
-    {
-      "name": "Pudumo, Nako A",
-      "score": "91.67%",
-      "rank": 258
-    },
-    {
-      "name": "Delight, Deborah",
-      "score": "91.67%",
-      "rank": 259
-    },
-    {
-      "name": "Naidoo, Shakerah",
-      "score": "91.55%",
-      "rank": 260
-    },
-    {
-      "name": "ZANDILE MNGANJANA",
-      "score": "91.53%",
-      "rank": 261
-    },
-    {
-      "name": "Hajwanie, Mikaeel",
-      "score": "91.49%",
-      "rank": 262
-    },
-    {
-      "name": "Mccullam, Jordan I",
-      "score": "91.49%",
-      "rank": 263
-    },
-    {
-      "name": "Khumalo, Celokuhle Zama",
-      "score": "91.49%",
-      "rank": 264
-    },
-    {
-      "name": "Sheldon, Nathan L",
-      "score": "91.43%",
-      "rank": 265
-    },
-    {
-      "name": "Ncwane, Nomcebo",
-      "score": "91.04%",
-      "rank": 266
-    },
-    {
-      "name": "Regal, Mujahid",
-      "score": "91.04%",
-      "rank": 267
-    },
-    {
-      "name": "Sydow, Ebrahim",
-      "score": "90.91%",
-      "rank": 268
-    },
-    {
-      "name": "Simpson, Chelsea R",
-      "score": "90.91%",
-      "rank": 269
-    },
-    {
-      "name": "Tokina, Asemahle",
-      "score": "90.91%",
-      "rank": 270
-    },
-    {
-      "name": "Gwele, Sispho",
-      "score": "90.91%",
-      "rank": 271
-    },
-    {
-      "name": "Valentine, Riyaan",
-      "score": "90.91%",
-      "rank": 272
-    },
-    {
-      "name": "Jacobs, Kirsten",
-      "score": "90.82%",
-      "rank": 273
-    },
-    {
-      "name": "Hendricks, Joshua S",
-      "score": "90.80%",
-      "rank": 274
-    },
-    {
-      "name": "Cornelius, Zahra",
-      "score": "90.70%",
-      "rank": 275
-    },
-    {
-      "name": "Oliver, Zahra",
-      "score": "90.65%",
-      "rank": 276
-    },
-    {
-      "name": "ndawule, Mbaraka",
-      "score": "90.57%",
-      "rank": 277
-    },
-    {
-      "name": "Mentor, Micah",
-      "score": "90.48%",
-      "rank": 278
-    },
-    {
-      "name": "Mjambana, Laura",
-      "score": "90.48%",
-      "rank": 279
-    },
-    {
-      "name": "Alexander, Mujahid",
-      "score": "90.48%",
-      "rank": 280
-    },
-    {
-      "name": "Mangcayi, Mzwandile J",
-      "score": "90.41%",
-      "rank": 281
-    },
-    {
-      "name": "Miya, Athenkosi L",
-      "score": "90.38%",
-      "rank": 282
-    },
-    {
-      "name": "LILITHA MHATU",
-      "score": "90.36%",
-      "rank": 283
-    },
-    {
-      "name": "Beme, Simbongile J",
-      "score": "90.32%",
-      "rank": 284
-    },
-    {
-      "name": "Mohamed, Yushrie",
-      "score": "90.32%",
-      "rank": 285
-    },
-    {
-      "name": "JAYLIN BALIE",
-      "score": "90.32%",
-      "rank": 286
-    },
-    {
-      "name": "Kerr, Cullan",
-      "score": "90.20%",
-      "rank": 287
-    },
-    {
-      "name": "Rakiep, Anushka",
-      "score": "90.20%",
-      "rank": 288
-    },
-    {
-      "name": "Mushiringi, Gragry L",
-      "score": "90.14%",
-      "rank": 289
-    },
-    {
-      "name": "Spolander, Logan P",
-      "score": "90.00%",
-      "rank": 290
-    },
-    {
-      "name": "De Vree, Stephanie",
-      "score": "90.00%",
-      "rank": 291
-    },
-    {
-      "name": "Zaindeen, Jiyaad",
-      "score": "90.00%",
-      "rank": 292
-    },
-    {
-      "name": "Choolan, Tristan",
-      "score": "90.00%",
-      "rank": 293
-    },
-    {
-      "name": "Lakay, Qudusiyya",
-      "score": "90.00%",
-      "rank": 294
-    },
-    {
-      "name": "Peter, Athandwe",
-      "score": "90.00%",
-      "rank": 295
-    },
-    {
-      "name": "Okeke, Odinaka C",
-      "score": "89.87%",
-      "rank": 296
-    },
-    {
-      "name": "Baadjies, Jaydene E",
-      "score": "89.86%",
-      "rank": 297
-    },
-    {
-      "name": "Matakane, Emihle",
-      "score": "89.83%",
-      "rank": 298
-    },
-    {
-      "name": "Williams, Zenobia",
-      "score": "89.71%",
-      "rank": 299
-    },
-    {
       "name": "Abrahams, Fareedah",
-      "score": "89.66%",
-      "rank": 300
-    },
-    {
-      "name": "Mehlo, Simamnkele",
-      "score": "89.66%",
-      "rank": 301
-    },
-    {
-      "name": "Mvula, Samkelisiwe",
-      "score": "89.66%",
-      "rank": 302
-    },
-    {
-      "name": "NOBANINGI IAM VILAKAZI",
-      "score": "89.66%",
-      "rank": 303
-    },
-    {
-      "name": "Ntshintshi, Mihlali",
-      "score": "89.66%",
-      "rank": 304
-    },
-    {
-      "name": "Byne, Dominic J",
-      "score": "89.58%",
-      "rank": 305
-    },
-    {
-      "name": "Markus, Adrienne",
-      "score": "89.47%",
-      "rank": 306
-    },
-    {
-      "name": "Samson, Kirstin L",
-      "score": "89.47%",
-      "rank": 307
-    },
-    {
-      "name": "KLASS NTOMBIZANDILE",
-      "score": "89.47%",
-      "rank": 308
-    },
-    {
-      "name": "Gogo, Unam",
-      "score": "89.36%",
-      "rank": 309
-    },
-    {
-      "name": "Van Wyk, Fiona",
-      "score": "89.36%",
-      "rank": 310
-    },
-    {
-      "name": "Logenstein, Mogamat Imtiaz",
-      "score": "89.33%",
-      "rank": 311
-    },
-    {
-      "name": "Makhiwane, Kamvelihle",
-      "score": "89.33%",
-      "rank": 312
-    },
-    {
-      "name": "Fihla, Milisa",
-      "score": "89.33%",
-      "rank": 313
-    },
-    {
-      "name": "Ntshinka, Linathi A",
-      "score": "89.29%",
-      "rank": 314
-    },
-    {
-      "name": "Stevens, Ayden L",
-      "score": "89.29%",
-      "rank": 315
-    },
-    {
-      "name": "CELESTINE ABRAHAMS",
-      "score": "89.19%",
-      "rank": 316
-    },
-    {
-      "name": "Nchunu, Thato",
-      "score": "89.19%",
-      "rank": 317
-    },
-    {
-      "name": "Barry, Jaden C",
-      "score": "89.19%",
-      "rank": 318
-    },
-    {
-      "name": "Blanckenberg, Ayden A",
-      "score": "89.16%",
-      "rank": 319
-    },
-    {
-      "name": "Fiellies, Tamia",
-      "score": "89.13%",
-      "rank": 320
-    },
-    {
-      "name": "Ngesi, Lindiwe",
-      "score": "89.09%",
-      "rank": 321
-    },
-    {
-      "name": "DeBruyn, Chad",
-      "score": "89.09%",
-      "rank": 322
-    },
-    {
-      "name": "Cishe, Likhona",
-      "score": "89.06%",
-      "rank": 323
-    },
-    {
-      "name": "Bunu, Sandiswa",
-      "score": "89.06%",
-      "rank": 324
-    },
-    {
-      "name": "NOSIPHO NZAMA",
-      "score": "89.06%",
-      "rank": 325
-    },
-    {
-      "name": "May, Taahirah",
-      "score": "89.00%",
-      "rank": 326
-    },
-    {
-      "name": "Kandon, Vinedine J",
-      "score": "88.89%",
-      "rank": 327
-    },
-    {
-      "name": "Mnyango, Lisakhanya",
-      "score": "88.89%",
-      "rank": 328
-    },
-    {
-      "name": "Hlangwana, Salizwa",
-      "score": "88.89%",
-      "rank": 329
-    },
-    {
-      "name": "Ntanjana, Sinotando",
-      "score": "88.89%",
-      "rank": 330
-    },
-    {
-      "name": "Abrahams, Yusrah",
-      "score": "88.89%",
-      "rank": 331
-    },
-    {
-      "name": "Sedicello, Denise",
-      "score": "88.89%",
-      "rank": 332
-    },
-    {
-      "name": "Sidloyi, Akha",
-      "score": "88.89%",
-      "rank": 333
-    },
-    {
-      "name": "Buekes, Casiddy",
-      "score": "88.89%",
-      "rank": 334
-    },
-    {
-      "name": "Jackson, Zaheer",
-      "score": "88.89%",
-      "rank": 335
-    },
-    {
-      "name": "Africa, Jordan D",
-      "score": "88.75%",
-      "rank": 336
-    },
-    {
-      "name": "Molisie, Brittney L",
-      "score": "88.71%",
-      "rank": 337
-    },
-    {
-      "name": "Erasmus, Jonatena M",
-      "score": "88.68%",
-      "rank": 338
-    },
-    {
-      "name": "Davids, Ishmail",
-      "score": "88.66%",
-      "rank": 339
-    },
-    {
-      "name": "Felkers, Yushree A",
-      "score": "88.57%",
-      "rank": 340
-    },
-    {
-      "name": "Rhodes, Ayden",
-      "score": "88.57%",
-      "rank": 341
-    },
-    {
-      "name": "Gwatyu, Axolile",
-      "score": "88.57%",
-      "rank": 342
-    },
-    {
-      "name": "Jacobs, Amy",
-      "score": "88.57%",
-      "rank": 343
-    },
-    {
-      "name": "Nxano, Okuhle H",
-      "score": "88.52%",
-      "rank": 344
-    },
-    {
-      "name": "Bergstedt, Sydney",
-      "score": "88.51%",
-      "rank": 345
-    },
-    {
-      "name": "Petersen, Tyra",
-      "score": "88.46%",
-      "rank": 346
-    },
-    {
-      "name": "Heuvel, Cassidy L",
-      "score": "88.46%",
-      "rank": 347
-    },
-    {
-      "name": "Magamnqa, Bulelani N",
-      "score": "88.46%",
-      "rank": 348
-    },
-    {
-      "name": "Sibidla, Hlomela Nomawonga",
-      "score": "88.37%",
-      "rank": 349
-    },
-    {
-      "name": "Naketsana, Kamohelo",
-      "score": "88.37%",
-      "rank": 350
-    },
-    {
-      "name": "Magoboza, Lulibo",
-      "score": "88.33%",
-      "rank": 351
-    },
-    {
-      "name": "Lupuzi, Tabani F",
-      "score": "88.24%",
-      "rank": 352
-    },
-    {
-      "name": "Basson, Ubernicia J",
-      "score": "88.24%",
-      "rank": 353
-    },
-    {
-      "name": "Stevens, Hayley J",
-      "score": "88.24%",
-      "rank": 354
-    },
-    {
-      "name": "Makhanya, Kakgiso",
-      "score": "88.24%",
-      "rank": 355
-    },
-    {
-      "name": "Hill, Kirsten",
-      "score": "88.24%",
-      "rank": 356
-    },
-    {
-      "name": "Njamela, Sandisiwe",
-      "score": "88.24%",
-      "rank": 357
-    },
-    {
-      "name": "Dewet, Abubakr",
-      "score": "88.24%",
-      "rank": 358
-    },
-    {
-      "name": "Ryklief, Zuleiga",
-      "score": "88.12%",
-      "rank": 359
-    },
-    {
-      "name": "Botman, Marco H",
-      "score": "88.10%",
-      "rank": 360
-    },
-    {
-      "name": "Onyeme, Ebube",
-      "score": "88.00%",
-      "rank": 361
-    },
-    {
-      "name": "Ross, May-Lee",
-      "score": "88.00%",
-      "rank": 362
-    },
-    {
-      "name": "KEOMA DOMINGOS",
-      "score": "88.00%",
-      "rank": 363
-    },
-    {
-      "name": "Njobo, Yongisa Olwethu",
-      "score": "87.93%",
-      "rank": 364
-    },
-    {
-      "name": "Blayi, Boniswa",
-      "score": "87.93%",
-      "rank": 365
-    },
-    {
-      "name": "Qureshi, Abohurera",
-      "score": "87.84%",
-      "rank": 366
-    },
-    {
-      "name": "Magson, Kelly",
-      "score": "87.80%",
-      "rank": 367
-    },
-    {
-      "name": "Ndabakayise, Lisakhanya",
-      "score": "87.80%",
-      "rank": 368
-    },
-    {
-      "name": "Titus, Mogammad Ayoob",
-      "score": "87.78%",
-      "rank": 369
-    },
-    {
-      "name": "Kokwana, Lima",
-      "score": "87.76%",
-      "rank": 370
-    },
-    {
-      "name": "Africa, Luke",
-      "score": "87.76%",
-      "rank": 371
-    },
-    {
-      "name": "Moilwe, Ivy N",
-      "score": "87.72%",
-      "rank": 372
-    },
-    {
-      "name": "Meyer, Ethan",
-      "score": "87.69%",
-      "rank": 373
-    },
-    {
-      "name": "Adams, Cole S",
-      "score": "87.65%",
-      "rank": 374
-    },
-    {
-      "name": "Jama, Siphokazi",
-      "score": "87.64%",
-      "rank": 375
-    },
-    {
-      "name": "Lang, Carl T",
-      "score": "87.64%",
-      "rank": 376
-    },
-    {
-      "name": "Manakele, Aviwe",
-      "score": "87.64%",
-      "rank": 377
-    },
-    {
-      "name": "Sardien, Andrea",
-      "score": "87.50%",
-      "rank": 378
-    },
-    {
-      "name": "Kuster, Anelisa L",
-      "score": "87.50%",
-      "rank": 379
-    },
-    {
-      "name": "Skonje, Nceddeka Blossom",
-      "score": "87.50%",
-      "rank": 380
-    },
-    {
-      "name": "Du Plessis, Sydney M",
-      "score": "87.50%",
-      "rank": 381
-    },
-    {
-      "name": "Wehr, Joedy G",
-      "score": "87.50%",
-      "rank": 382
-    },
-    {
-      "name": "Hendricks, Cassidy",
-      "score": "87.50%",
-      "rank": 383
-    },
-    {
-      "name": "KHANYA QEQE",
-      "score": "87.50%",
-      "rank": 384
-    },
-    {
-      "name": "Ncedani, Xoliswa",
-      "score": "87.36%",
-      "rank": 385
-    },
-    {
-      "name": "Weinand, Jasmine M",
-      "score": "87.32%",
-      "rank": 386
-    },
-    {
-      "name": "Mayekiso, Lisakhanya",
-      "score": "87.18%",
-      "rank": 387
-    },
-    {
-      "name": "Mgolozeli, Kamvalethu",
-      "score": "87.13%",
-      "rank": 388
-    },
-    {
-      "name": "Steffenson, Keano",
-      "score": "87.10%",
-      "rank": 389
-    },
-    {
-      "name": "Njaza, Mangaliso A",
-      "score": "87.06%",
-      "rank": 390
-    },
-    {
-      "name": "MIHLALI YASE",
-      "score": "86.96%",
-      "rank": 391
-    },
-    {
-      "name": "Davids, Ammaarah",
-      "score": "86.89%",
-      "rank": 392
-    },
-    {
-      "name": "Mitchell, Conley C",
-      "score": "86.89%",
-      "rank": 393
-    },
-    {
-      "name": "Madikane, Simbulele",
-      "score": "86.89%",
-      "rank": 394
-    },
-    {
-      "name": "Muller, Inga",
-      "score": "86.76%",
-      "rank": 395
-    },
-    {
-      "name": "Africa, Brooklyn D",
-      "score": "86.75%",
-      "rank": 396
-    },
-    {
-      "name": "Stoffels, Junaid",
-      "score": "86.67%",
-      "rank": 397
-    },
-    {
-      "name": "Nyongwana, Lilitha",
-      "score": "86.67%",
-      "rank": 398
-    },
-    {
-      "name": "Fisher, Robin-Leigh T",
-      "score": "86.67%",
-      "rank": 399
-    },
-    {
-      "name": "Mramba, Iviwe",
-      "score": "86.67%",
-      "rank": 400
-    },
-    {
-      "name": "VERNAZ OLCKERS",
-      "score": "86.63%",
-      "rank": 401
-    },
-    {
-      "name": "Gcilitshana, Uzukhanye E",
-      "score": "86.61%",
-      "rank": 402
-    },
-    {
-      "name": "Pakati, Likho",
-      "score": "86.59%",
-      "rank": 403
-    },
-    {
-      "name": "AAKIFAH VICTOR",
-      "score": "86.54%",
-      "rank": 404
-    },
-    {
-      "name": "Claassen, Meagan M",
-      "score": "86.49%",
-      "rank": 405
-    },
-    {
-      "name": "Louw, Luciano",
-      "score": "86.49%",
-      "rank": 406
-    },
-    {
-      "name": "Poni, Bukho E",
-      "score": "86.49%",
-      "rank": 407
-    },
-    {
-      "name": "Booi, Thandie D",
-      "score": "86.49%",
-      "rank": 408
-    },
-    {
-      "name": "Adams, Imtiaz",
-      "score": "86.47%",
-      "rank": 409
-    },
-    {
-      "name": "Caswell, Connor R",
-      "score": "86.44%",
-      "rank": 410
-    },
-    {
-      "name": "Ismay, Jamie",
-      "score": "86.42%",
-      "rank": 411
-    },
-    {
-      "name": "Staggie, Ridah",
-      "score": "86.36%",
-      "rank": 412
-    },
-    {
-      "name": "Coulsen, Lyle",
-      "score": "86.36%",
-      "rank": 413
+      "score": "100.00%",
+      "rank": 245
     }
   ]
 }
